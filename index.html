@@ -287,7 +287,8 @@
       completeBtn:"✓ Выполнено", undoBtn:"↺ Вернуть", reschedBtn:"Перенести", deleteBtn:"Удалить",
       remaining:"Осталось", reasonLabel:"Причина переноса:",
       screenshotBtn:"📸 Снимок экрана", importBtn:"📂 Импорт", installBtn:"📲 Установить",
-      currentMonthStat:"Текущий месяц", prevMonthStat:"Прошлый месяц"
+      currentMonthStat:"Текущий месяц", prevMonthStat:"Прошлый месяц",
+      taskPlaceholder:"Что сделать?", searchPlaceholder:"Название..."
     },
     en: {
       taskLabel:"📌 Task", startLabel:"🕘 Start", endLabel:"🕔 End", priorityLabel:"⚡ Priority",
@@ -305,7 +306,8 @@
       completeBtn:"✓ Done", undoBtn:"↺ Undo", reschedBtn:"Reschedule", deleteBtn:"Delete",
       remaining:"Remaining", reasonLabel:"Reason:",
       screenshotBtn:"📸 Screenshot", importBtn:"📂 Import", installBtn:"📲 Install",
-      currentMonthStat:"Current month", prevMonthStat:"Prev. month"
+      currentMonthStat:"Current month", prevMonthStat:"Prev. month",
+      taskPlaceholder:"What to do?", searchPlaceholder:"Title..."
     },
     uz: {
       taskLabel:"📌 Vazifa", startLabel:"🕘 Boshi", endLabel:"🕔 Tugashi", priorityLabel:"⚡ Muhimlik",
@@ -323,7 +325,8 @@
       completeBtn:"✓ Bajarildi", undoBtn:"↺ Qaytar", reschedBtn:"Koʻchir", deleteBtn:"Oʻchir",
       remaining:"Qoldi", reasonLabel:"Sababi:",
       screenshotBtn:"📸 Rasm", importBtn:"📂 Import", installBtn:"📲 Oʻrnatish",
-      currentMonthStat:"Joriy oy", prevMonthStat:"Oʻtgan oy"
+      currentMonthStat:"Joriy oy", prevMonthStat:"Oʻtgan oy",
+      taskPlaceholder:"Nima qilish kerak?", searchPlaceholder:"Sarlavha..."
     }
   };
 
@@ -348,6 +351,8 @@
     // Кнопки без data-i18n (динамические или иконочные)
     document.getElementById('menuScreenshotBtn').innerText = t.screenshotBtn;
     document.getElementById('pwaInstallBtn').innerText = t.installBtn;
+    document.getElementById('taskTitle').placeholder = t.taskPlaceholder;
+    document.getElementById('searchTasks').placeholder = t.searchPlaceholder;
     // Метка даты
     document.getElementById('selectedDateLabel').innerText = currentDate;
     // Перерисовка
